@@ -83,6 +83,9 @@ const Header = () => {
             <Link to="/ebus" className="text-foreground hover:text-primary transition-colors text-sm xl:text-base">
               eBus
             </Link>
+            <Link to="/live-tracking" className="text-foreground hover:text-primary transition-colors text-sm xl:text-base">
+              Live Tracking
+            </Link>
             <button onClick={() => scrollToSection("contact")} className="text-foreground hover:text-primary transition-colors text-sm xl:text-base">
               Contact Us
             </button>
@@ -106,6 +109,7 @@ const Header = () => {
               <Link key={page.path} to={page.path} className="text-foreground hover:text-primary transition-colors text-left pl-4" onClick={() => setIsMenuOpen(false)}>{page.name}</Link>
             ))}
             <Link to="/ebus" className="text-foreground hover:text-primary transition-colors text-left" onClick={() => setIsMenuOpen(false)}>eBus</Link>
+            <Link to="/live-tracking" className="text-foreground hover:text-primary transition-colors text-left" onClick={() => setIsMenuOpen(false)}>Live Tracking</Link>
             <button onClick={() => scrollToSection("contact")} className="text-foreground hover:text-primary transition-colors text-left">Contact Us</button>
           </nav>
         )}
