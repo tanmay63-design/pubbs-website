@@ -19,6 +19,7 @@ import Publication from "./pages/resources/Publication";
 import CaseStudy from "./pages/resources/CaseStudy";
 import Videos from "./pages/resources/Videos";
 import LiveTracking from "./pages/LiveTracking";
+import Reports from "./pages/Reports";
 
 const queryClient = new QueryClient();
 
@@ -44,6 +45,7 @@ const App = () => (
           <Route path="/resources/case-study" element={<CaseStudy />} />
           <Route path="/resources/videos" element={<Videos />} />
           <Route path="/live-tracking" element={<LiveTracking />} />
+          <Route path="/reports" element={<Reports />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </BrowserRouter>
